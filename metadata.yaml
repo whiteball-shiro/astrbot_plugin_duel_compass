@@ -1,0 +1,23 @@
+name: astrbot_plugin_duel_compass
+author: whiteball-shiro
+version: "0.1.0"
+display_name: 游戏王 Duel Compass 决斗罗盘
+short_desc: 游戏王查卡、卡图、OCG 裁定 FAQ、禁限卡表、卡组与起手概率
+desc: |
+  游戏王（Yu-Gi-Oh! / YGO）AI 助手，支持自然语言工具调用和指令。
+  在线查卡、带来源的 OCG FAQ 与禁限表、卡组结构检查、洗牌及起手概率。
+  无需部署决斗引擎即可使用基础功能；可选接入 Duel Compass 增强规则检索。
+repo: https://github.com/whiteball-shiro/astrbot_plugin_duel_compass
+category: entertainment
+tags:
+  - 游戏王
+  - 查卡
+  - OCG
+  - 裁定
+  - 卡组
+  - YGO
+  - Yu-Gi-Oh
+astrbot_version: ">=4.5.7,<5"
+links:
+  homepage: https://github.com/whiteball-shiro/duel-compass
+  issues: https://github.com/whiteball-shiro/astrbot_plugin_duel_compass/issues
