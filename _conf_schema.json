@@ -1,0 +1,17 @@
+{
+  "online_lookup": {
+    "description": "允许查询百鸽公开 API（卡名、密码及裁定查询关键词会发送至百鸽；不发送聊天记录）",
+    "type": "bool",
+    "default": true
+  },
+  "send_images": {
+    "description": "/ygo 指令是否附带缩略卡图（百鸽 CDN）",
+    "type": "bool",
+    "default": false
+  },
+  "backend_enabled": {
+    "description": "启用可选的本机 Duel Compass 只读规则检索桥接（127.0.0.1:19982）",
+    "type": "bool",
+    "default": false
+  }
+}
